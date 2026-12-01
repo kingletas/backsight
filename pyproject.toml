@@ -8,7 +8,7 @@ authors = [{ name = "Luis Tineo", email = "code@kingletas.com" }]
 requires-python = ">=3.12"
 dependencies = [
     "tomli-w>=1.2.0",
-    "tree-sitter>=0.26.0",
+    "tree-sitter>=0.27.0",
     "tree-sitter-hcl>=1.2",
 ]
 
@@ -17,13 +17,13 @@ backsight = "backsight.cli:main"
 
 [dependency-groups]
 dev = [
-    "pytest>=9.1.1",
-    "ruff>=0.16.6",
-    "pyyaml>=6.0.3",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+    "pyyaml>=6.0.4",
     # The integration suite checks the emulator through its own API. It was
     # only ever found through the system's site-packages, so a clean runner
     # could not even collect the tests.
-    "boto3>=1.43.89",
+    "boto3>=1.44.13",
 ]
 
 [build-system]
